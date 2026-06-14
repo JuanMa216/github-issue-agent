@@ -1,6 +1,3 @@
-// Classifier agent: categorizes issues using an LLM via OpenRouter
-// classifierAgent.js - Clasifica y prioriza issues usando IA
-
 import OpenAI from "openai";
 import dotenv from "dotenv";
 

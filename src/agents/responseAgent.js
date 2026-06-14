@@ -1,6 +1,3 @@
-// Response agent: generates and posts AI-driven replies to issues
-// responseAgent.js - Redacta una respuesta o acción sugerida para cada issue
-
 import OpenAI from "openai";
 import dotenv from "dotenv";
 

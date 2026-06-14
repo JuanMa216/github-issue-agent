@@ -1,4 +1,3 @@
-// fetchAgent.js - Obtiene issues abiertos de un repositorio de GitHub
 import { Octokit } from "@octokit/rest";
 import dotenv from "dotenv";
 
